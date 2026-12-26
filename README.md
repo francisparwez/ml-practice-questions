@@ -39,9 +39,9 @@ This repository contains 48 questions across eight machine learning algorithms, 
 
 - [x] **Q4. Predict Sales Using Advertising Expenditure** — Created a 30-record advertising dataset with TV, radio, and online expenditure features; trained a Multiple Linear Regression model, predicted sales, and identified the direction of each feature coefficient. Implementation: `01-linear-regression/a_predict_sales_advertising_expenditure.py`.
 - [x] **Q5. Investigate the Effect of Outliers** — Trained Linear Regression models before and after adding an unusually high exam score, compared their coefficients, intercepts, and predictions, calculated the changes caused by the outlier, and visualized both fitted regression lines. Implementation: `01-linear-regression/Level ML2 - Intermediate/5_investigate_the_effect_of_outliers.py`.
-- [ ] **Q6. Compare Polynomial and Linear Regression** — Compare linear and polynomial models on curved data.
+- [x] **Q6. Compare Polynomial and Linear Regression** — Generated synthetic advertising expenditure and sales data with a curved relationship, trained Linear Regression and degree-2 Polynomial Regression models, compared their predictions and R² scores, and visualized both fitted curves. Implementation: `01-linear-regression/Level ML2 - Intermediate/06_compare_polynomial__linear_regression.py`.
 
-**Concepts:** `LinearRegression()`, `.fit()`, `.predict()`, `np.column_stack()`, `train_test_split()`, `mean_absolute_error()`, `mean_squared_error()`, `r2_score()`, multiple features, feature coefficients, outliers, model sensitivity, regression visualization, MAE, MSE, RMSE, R², intercept, polynomial features.
+**Concepts:** `LinearRegression()`, `.fit()`, `.predict()`, `np.column_stack()`, `train_test_split()`, `mean_absolute_error()`, `mean_squared_error()`, `r2_score()`, multiple features, feature coefficients, outliers, model sensitivity, regression visualization, MAE, MSE, RMSE, R², intercept, `PolynomialFeatures()`, polynomial features, underfitting, model evaluation.
 
 ### 🎯 2. Logistic Regression — Questions 7–12
 
@@ -173,7 +173,7 @@ This repository contains 48 questions across eight machine learning algorithms, 
 
 | Algorithm           | Beginner | Intermediate |    Total |
 | ------------------- | -------: | -----------: | -------: |
-| Linear Regression   |      3/3 |          2/3 |      5/6 |
+| Linear Regression   |      3/3 |          3/3 |      6/6 |
 | Logistic Regression |      0/3 |          0/3 |      0/6 |
 | Decision Trees      |      0/3 |          0/3 |      0/6 |
 | Random Forest       |      0/3 |          0/3 |      0/6 |
@@ -181,23 +181,21 @@ This repository contains 48 questions across eight machine learning algorithms, 
 | SVM                 |      0/3 |          0/3 |      0/6 |
 | KNN                 |      0/3 |          0/3 |      0/6 |
 | K-Means Clustering  |      0/3 |          0/3 |      0/6 |
-| **Total**           | **3/24** |     **2/24** | **5/48** |
+| **Total**           | **3/24** |     **3/24** | **6/48** |
 
 ## 📁 Project Structure
 
 ```text
 ml-practice-questions/
-├── 01-linear-regression/
-│   ├── a_student-exam-scores.py
-│   ├── b_predict_employee_salaries.py
-│   ├── c_evaluate_regression_model.py
-│   ├── Level ML1 - Beginner/
-│   │   ├── 1_student-exam-scores.py
-│   │   ├── 2_predict_employee_salaries.py
-│   │   └── 3_evaluate_regression_model.py
-│   ├── Level ML2 - Intermediate/
-│   │   ├── 4_predict_sales_advertising_expenditure.py
-│   │   └── 5_investigate_the_effect_of_outliers.py
+├── 01-linear-regression
+│   ├── Level ML1 - Beginner
+│   │   ├── 01_student-exam-scores.py
+│   │   ├── 02_predict_employee_salaries.py
+│   │   └── 03_evaluate_regression_model.py
+│   └── Level ML2 - Intermediate
+│       ├── 04_predict_sales_advertising_expenditure.py
+│       ├── 05_investigate_the_effect_of_outliers.py
+│       └── 06_compare_polynomial__linear_regression.py
 └── README.md
 ```
 
@@ -252,10 +250,10 @@ After completing these exercises, the goal is to be able to:
 
 Use this section to record completed questions and noteworthy improvements.
 
-- **Completed questions:** 5 / 48
+- **Completed questions:** 6 / 48
 - **Beginner questions:** 3 / 24
-- **Intermediate questions:** 2 / 24
-- **Algorithms completed:** 0 / 8
+- **Intermediate questions:** 3 / 24
+- **Algorithms completed:** 1 / 8
 
 Update the progress tracker and relevant checkboxes as each solution is completed.
 
