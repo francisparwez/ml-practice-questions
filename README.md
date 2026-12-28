@@ -31,14 +31,14 @@ This repository contains 48 questions across eight machine learning algorithms, 
 
 #### Level ML1 — Beginner
 
-- [x] **Q1. Predict Student Exam Scores** — Trained a Linear Regression model using study hours to predict exam scores; displayed the prediction for 7 hours, coefficient, and intercept. Implementation: `01-linear-regression/a_student-exam-scores.py`.
-- [x] **Q2. Predict Employee Salaries** — Generated a 50-row synthetic dataset, split it into training and testing sets, trained a Linear Regression model using years of experience, and created a `predict_salary()` function to estimate salary for 4.5 years of experience. Also generated test-set predictions and compared them with actual salaries. Implementation: `01-linear-regression/b_predict_employee_salaries.py`.
-- [x] **Q3. Evaluate a Regression Model** — Generated a 75-row synthetic dataset of house sizes and prices, split it into training and testing sets, trained a Linear Regression model, and evaluated test predictions using MAE, MSE, RMSE, and R². Implementation: `01-linear-regression/c_evaluate_regression_model.py`.
+- [x] **Q1. Predict Student Exam Scores** — Trained a Linear Regression model using study hours to predict exam scores; displayed the prediction for 7 hours, coefficient, and intercept. Implementation: `01-linear-regression/Level ML1 - Beginner/01_student-exam-scores.py`.
+- [x] **Q2. Predict Employee Salaries** — Generated a 50-row synthetic dataset, split it into training and testing sets, trained a Linear Regression model using years of experience, and created a `predict_salary()` function to estimate salary for 4.5 years of experience. Also generated test-set predictions and compared them with actual salaries. Implementation: `01-linear-regression/Level ML1 - Beginner/02_predict_employee_salaries.py`.
+- [x] **Q3. Evaluate a Regression Model** — Generated a 75-row synthetic dataset of house sizes and prices, split it into training and testing sets, trained a Linear Regression model, and evaluated test predictions using MAE, MSE, RMSE, and R². Implementation: `01-linear-regression/Level ML1 - Beginner/03_evaluate_regression_model.py`.
 
 #### Level ML2 — Intermediate
 
-- [x] **Q4. Predict Sales Using Advertising Expenditure** — Created a 30-record advertising dataset with TV, radio, and online expenditure features; trained a Multiple Linear Regression model, predicted sales, and identified the direction of each feature coefficient. Implementation: `01-linear-regression/a_predict_sales_advertising_expenditure.py`.
-- [x] **Q5. Investigate the Effect of Outliers** — Trained Linear Regression models before and after adding an unusually high exam score, compared their coefficients, intercepts, and predictions, calculated the changes caused by the outlier, and visualized both fitted regression lines. Implementation: `01-linear-regression/Level ML2 - Intermediate/5_investigate_the_effect_of_outliers.py`.
+- [x] **Q4. Predict Sales Using Advertising Expenditure** — Created a 30-record advertising dataset with TV, radio, and online expenditure features; trained a Multiple Linear Regression model, predicted sales, and identified the direction of each feature coefficient. Implementation: `01-linear-regression/Level ML2 - Intermediate/04_predict_sales_advertising_expenditure.py`.
+- [x] **Q5. Investigate the Effect of Outliers** — Trained Linear Regression models before and after adding an unusually high exam score, compared their coefficients, intercepts, and predictions, calculated the changes caused by the outlier, and visualized both fitted regression lines. Implementation: `01-linear-regression/Level ML2 - Intermediate/05_investigate_the_effect_of_outliers.py`.
 - [x] **Q6. Compare Polynomial and Linear Regression** — Generated synthetic advertising expenditure and sales data with a curved relationship, trained Linear Regression and degree-2 Polynomial Regression models, compared their predictions and R² scores, and visualized both fitted curves. Implementation: `01-linear-regression/Level ML2 - Intermediate/06_compare_polynomial__linear_regression.py`.
 
 **Concepts:** `LinearRegression()`, `.fit()`, `.predict()`, `np.column_stack()`, `train_test_split()`, `mean_absolute_error()`, `mean_squared_error()`, `r2_score()`, multiple features, feature coefficients, outliers, model sensitivity, regression visualization, MAE, MSE, RMSE, R², intercept, `PolynomialFeatures()`, polynomial features, underfitting, model evaluation.
@@ -49,7 +49,7 @@ This repository contains 48 questions across eight machine learning algorithms, 
 
 #### Level ML1 — Beginner
 
-- [ ] **Q7. Predict Whether a Student Passes** — Classify pass/fail outcomes using study hours.
+- [x] **Q7. Predict Whether a Student Passes** — Created a 14-record dataset of study hours and binary pass/fail labels, split the data using stratified train/test sampling, trained a Logistic Regression model, and evaluated predictions using accuracy, a confusion matrix, and a classification report. Predicted pass probabilities for new students using `predict_proba()` and classified their outcomes using the default 0.5 threshold. Implementation: `02-logistic-regression/Level ML1 - Beginner/07_predict_whether_a_student_passes.py`.
 - [ ] **Q8. Detect Spam Messages** — Classify messages using text vectorization and Logistic Regression.
 - [ ] **Q9. Evaluate Classification Predictions** — Measure customer churn classification performance.
 
@@ -59,7 +59,7 @@ This repository contains 48 questions across eight machine learning algorithms, 
 - [ ] **Q11. Experiment with Classification Thresholds** — Compare classification results at different probability thresholds.
 - [ ] **Q12. Handle Imbalanced Classification** — Compare baseline and class-weighted models on fraud data.
 
-**Concepts:** `LogisticRegression()`, `predict_proba()`, `CountVectorizer()`, precision, recall, F1-score, confusion matrix, classification thresholds, class imbalance.
+**Concepts:** `LogisticRegression()`, `.fit()`, `.predict()`, `predict_proba()`, `train_test_split()`, `accuracy_score()`, `classification_report()`, `confusion_matrix()`, binary classification, predicted probabilities, 0.5 classification threshold, `CountVectorizer()`, precision, recall, F1-score, class imbalance.
 
 ### 🌳 3. Decision Trees — Questions 13–18
 
@@ -174,14 +174,14 @@ This repository contains 48 questions across eight machine learning algorithms, 
 | Algorithm           | Beginner | Intermediate |    Total |
 | ------------------- | -------: | -----------: | -------: |
 | Linear Regression   |      3/3 |          3/3 |      6/6 |
-| Logistic Regression |      0/3 |          0/3 |      0/6 |
+| Logistic Regression |      1/3 |          0/3 |      1/6 |
 | Decision Trees      |      0/3 |          0/3 |      0/6 |
 | Random Forest       |      0/3 |          0/3 |      0/6 |
 | XGBoost             |      0/3 |          0/3 |      0/6 |
 | SVM                 |      0/3 |          0/3 |      0/6 |
 | KNN                 |      0/3 |          0/3 |      0/6 |
 | K-Means Clustering  |      0/3 |          0/3 |      0/6 |
-| **Total**           | **3/24** |     **3/24** | **6/48** |
+| **Total**           | **4/24** |     **3/24** | **7/48** |
 
 ## 📁 Project Structure
 
@@ -196,6 +196,9 @@ ml-practice-questions/
 │       ├── 04_predict_sales_advertising_expenditure.py
 │       ├── 05_investigate_the_effect_of_outliers.py
 │       └── 06_compare_polynomial__linear_regression.py
+├── 02-logistic-regression
+│   └── Level ML1 - Beginner
+│       └── 07_predict_whether_a_student_passes.py
 └── README.md
 ```
 
@@ -250,8 +253,8 @@ After completing these exercises, the goal is to be able to:
 
 Use this section to record completed questions and noteworthy improvements.
 
-- **Completed questions:** 6 / 48
-- **Beginner questions:** 3 / 24
+- **Completed questions:** 7 / 48
+- **Beginner questions:** 4 / 24
 - **Intermediate questions:** 3 / 24
 - **Algorithms completed:** 1 / 8
 
