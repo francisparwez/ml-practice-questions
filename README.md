@@ -191,7 +191,8 @@ ml-practice-questions/
 │   ├── Level ML1 - Beginner
 │   │   ├── 01_student-exam-scores.py
 │   │   ├── 02_predict_employee_salaries.py
-│   │   └── 03_evaluate_regression_model.py
+│   │   ├── 03_evaluate_regression_model.py
+│   │   └── practice.py
 │   └── Level ML2 - Intermediate
 │       ├── 04_predict_sales_advertising_expenditure.py
 │       ├── 05_investigate_the_effect_of_outliers.py
@@ -257,6 +258,7 @@ Use this section to record completed questions and noteworthy improvements.
 - **Beginner questions:** 4 / 24
 - **Intermediate questions:** 3 / 24
 - **Algorithms completed:** 1 / 8
+- **Revision practice:** Revisited previously completed questions using `01-linear-regression/Level ML1 - Beginner/practice.py`.
 
 Update the progress tracker and relevant checkboxes as each solution is completed.
 
